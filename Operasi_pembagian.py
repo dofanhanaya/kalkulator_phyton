@@ -1,0 +1,8 @@
+def bagi(a, b):
+    """Mengembalikan hasil a / b. Memunculkan ZeroDivisionError jika b = 0."""
+    return a / b
+
+
+DAFTAR_OPERASI = {
+    "4": ("Pembagian", bagi),
+}
