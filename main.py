@@ -1,14 +1,23 @@
 """Kalkulator sederhana berbasis terminal."""
 
-import operasi_dasar
-import operasi_lanjut
+import operasi_tambah
+import operasi_pengurangan
+import operasi_kali
+import operasi_pembagian
+
+MODUL_OPERASI = (
+    operasi_tambah,
+    operasi_pengurangan,
+    operasi_kali,
+    operasi_pembagian,
+)
 
 
 def gabung_operasi():
     """Menggabungkan daftar operasi dari semua modul."""
     daftar_operasi = {}
-    daftar_operasi.update(operasi_dasar.DAFTAR_OPERASI)
-    daftar_operasi.update(operasi_lanjut.DAFTAR_OPERASI)
+    for modul in MODUL_OPERASI:
+        daftar_operasi.update(modul.DAFTAR_OPERASI)
     return daftar_operasi
 
 
