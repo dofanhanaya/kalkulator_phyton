@@ -6,4 +6,6 @@ def tambah(a, b):
     return a + b
 
 
-DAFTAR_OPERASI = {}
+DAFTAR_OPERASI = {
+     "1": ("Penjumlahan", tambah),
+}
