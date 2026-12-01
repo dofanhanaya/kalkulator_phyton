@@ -9,7 +9,7 @@ MODUL_OPERASI = (
     operasi_tambah,
     operasi_pengurangan,
     operasi_kali,
-    Operasi_pembagian,
+    operasi_pembagian,
 )
 
 
