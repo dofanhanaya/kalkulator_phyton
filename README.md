@@ -6,10 +6,26 @@ Program dapat melakukan perhitungan dasar dan dibuat untuk tugas
 mata kuliah CSP1071 Pengenalan Pemrograman.
 
 ## Fitur Utama
-(isi di sini)
+
+- Penjumlahan dua bilangan
+- Pengurangan dua bilangan
+- Perkalian dua bilangan
+- Pembagian dua bilangan
+- Setiap operasi dipisah dalam berkas tersendiri agar kode mudah dibaca
+
 
 ## Panduan Instalasi
-(isi di sini)
+**Prasyarat:** Python 3 sudah terpasang. Untuk memeriksanya, jalankan `python --version` di terminal.
+
+1. Unduh program dari GitHub:
+   ```bash
+   git clone https://github.com/dofanhanaya/kalkulator_phyton.git
+   ```
+2. Masuk ke folder program:
+   ```bash
+   cd kalkulator_phyton
+   ```
+3. Program ini tidak memerlukan library tambahan, jadi tidak perlu menjalankan `pip install`.
 
 ## Panduan Menjalankan
 1. Buka terminal di folder `kalkulator_phyton`.
