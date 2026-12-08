@@ -72,4 +72,9 @@ flowchart TD
 Program dimulai dari `main.py`. Pengguna memasukkan dua angka lalu memilih operasi. Berdasarkan pilihan itu, `main.py` memanggil fungsi dari berkas operasi yang sesuai. Pada pembagian, program memeriksa dulu apakah angka kedua sama dengan nol agar tidak terjadi error. Hasil perhitungan ditampilkan ke layar, lalu program selesai.
 
 ## Daftar Kontributor
-(isi di sini)
+| Nama | NIM | Akun GitHub | Peran |
+|---|---|---|---|
+| Dofan Waroka | 260211060054 | [dofanhanaya] (https://github.com/dofanhanaya) | Project Maintainer |
+| Daeng Andi | 260211060124 | [Andiyou] (https://github.com/Andiyou) | Contributor |
+| Andromeda Rizcar Brilliand Tempo | 260211060066 | [AndroTrs] (https://github.com/AndroTrs) | Contributor |
+| Reagen Manupessy  | 260211060134 | [reagenmanupessy69-code] (https://github.com/reagenmanupessy69-code) | Contributor |
